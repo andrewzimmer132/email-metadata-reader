@@ -23,6 +23,7 @@
             {% elif LANGUAGE_CODE == 'ja' %}メールメタデータリーダー
             {% elif LANGUAGE_CODE == 'zh-hans' %}电子邮件元数据阅读器
             {% else %}Email Metadata Reader{% endif %}</div>
+        <div class="nav-brand"><img src="{% static 'images/logo.svg' %}" alt="Logo" style="width: 20px; height: 20px;"> Metadata Reader</div>
         <div class="nav-links">
             {% if is_authenticated %}
                 <span>{% if LANGUAGE_CODE == 'es' %}Bienvenida, {{ user.username }}
