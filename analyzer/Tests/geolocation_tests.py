@@ -49,7 +49,7 @@ class GeolocationTests(TestCase):
 
 
     def test_region_city(self):
-        result = lookup_ip("128.101.101.101")
+        result = lookup_ip("129.89.0.0")
         print()
         print("test3  for region and city")
         print("Country:", result["country"])
